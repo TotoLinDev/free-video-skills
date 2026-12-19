@@ -5,8 +5,11 @@ Three open-source Agent Skills that turn everyday material — app screenshots, 
 | Skill | Input | Output | For |
 | --- | --- | --- | --- |
 | [app-launch-cinematic-free](skills/app-launch-cinematic-free/) | 1–5 app screenshots | 15-second launch film with brand-colored light and an original score | App & indie developers |
+| ![](skills/app-launch-cinematic-free/media/demo.gif) | | | |
 | [github-repo-to-video](skills/github-repo-to-video/) | GitHub URL or local repo | 15–30 second project trailer with terminal, scrolling code and animated badges | Open-source authors |
+| ![](skills/github-repo-to-video/media/demo.gif) | | | |
 | [resume-to-portfolio-video](skills/resume-to-portfolio-video/) | PDF or Markdown resume | 30-second introduction video, contact details hidden | Job seekers |
+| ![](skills/resume-to-portfolio-video/media/demo.gif) | | | |
 
 ## Why these skills
 
