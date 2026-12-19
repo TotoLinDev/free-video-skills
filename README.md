@@ -22,7 +22,7 @@ Every skill in this collection follows the same principles:
 Copy a skill folder into your skills directory:
 
 ```sh
-git clone https://github.com/a215445-coder/free-video-skills.git
+git clone https://github.com/TotoLinDev/free-video-skills.git
 mkdir -p ~/.agents/skills
 cp -R free-video-skills/skills/app-launch-cinematic-free ~/.agents/skills/
 ```
@@ -39,6 +39,6 @@ Each skill is also self-contained: the complete rendering code is embedded in it
 
 ## Credits
 
-Built by [a215445-coder](https://github.com/a215445-coder) — student developer, UKM. The launch-video pipeline was proven in the Jom Bina hackathon (SplitLah, an AA bill-splitting app) before being generalized here.
+Built by [TotoLinDev](https://github.com/TotoLinDev) — student developer, UKM. The launch-video pipeline was proven in the Jom Bina hackathon (SplitLah, an AA bill-splitting app) before being generalized here.
 
 If a skill saves you time, a star on this repo helps others find it.
